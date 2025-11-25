@@ -1,0 +1,70 @@
+proxies:
+  - name: "VIP專綫（美国1）"
+    type: ss
+    server: 54.234.2.71
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（美国2）"
+    type: ss
+    server: 54.221.125.103
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（美国3）"
+    type: ss
+    server: 54.227.20.148
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（日本1）"
+    type: ss
+    server: 52.19.39.121
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（韩国1）"
+    type: ss
+    server: 34.244.36.2
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（加拿大1）"
+    type: ss
+    server: 54.196.160.229
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（香港1）"
+    type: ss
+    server: 15.237.174.107
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（新加坡1）"
+    type: ss
+    server: 34.244.145.69
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（台湾1）"
+    type: ss
+    server: 13.39.235.94
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+
+  - name: "VIP專綫（日本2）"
+    type: ss
+    server: 108.129.213.148
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
